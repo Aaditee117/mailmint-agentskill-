@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "mailmint-ui",
+      "runtimeExecutable": "C:/Users/Adite/OneDrive/Desktop/Projects/mailmint/Mailmint/.venv/Scripts/python.exe",
+      "runtimeArgs": ["C:/Users/Adite/OneDrive/Desktop/Projects/mailmint/Mailmint/run.py", "ui", "--no-browser"],
+      "port": 5000
+    }
+  ]
+}
